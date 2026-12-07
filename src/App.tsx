@@ -323,6 +323,11 @@ export default function App() {
             </p>
             <p className="font-mono">Lima, Perú · Accesibilidad e Inclusión</p>
           </div>
+          <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#6B7280]">
+            <p>
+              Alumna: Gracce Muñoz Vilchez
+            </p>
+          </div>
         </div>
       </footer>
     </div>
