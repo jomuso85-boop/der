@@ -323,7 +323,7 @@ export default function App() {
             </p>
             <p className="font-mono">Lima, Perú · Accesibilidad e Inclusión</p>
           </div>
-          <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#6B7280]">
+          <div className="md:col-span-4">
             <p className="font-mono text-xs text-[#111419] mb-3">Alumna: Gracce Muñoz Vilchez</p>
           </div>
         </div>
