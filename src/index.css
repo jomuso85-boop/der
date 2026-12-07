@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FAFAF9;
+  --color-paper-alt: #F3F4F6;
+  --color-ink: #111419;
+  --color-ink-muted: #4B5563;
+  --color-lapis: #1B365D;
+  --color-lapis-hover: #132847;
+  --color-crimson: #9E1B2A;
+  --color-hairline: #E2E5EA;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+  }
+
+  /* Accessibility: Large text mode */
+  html.text-scale-large {
+    font-size: 18px;
+  }
+
+  /* Accessibility: High contrast mode for visual clarity */
+  html.high-contrast {
+    --color-paper: #FFFFFF;
+    --color-paper-alt: #F1F2F4;
+    --color-ink: #000000;
+    --color-ink-muted: #1F2937;
+    --color-lapis: #0B254A;
+    --color-hairline: #9CA3AF;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-lapis);
+    outline-offset: 3px;
+  }
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.4rem;
+  font-weight: 600;
+  float: left;
+  line-height: 0.85;
+  margin-right: 0.65rem;
+  margin-top: 0.25rem;
+  color: var(--color-lapis);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

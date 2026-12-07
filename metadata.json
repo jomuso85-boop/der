@@ -1,0 +1,8 @@
+{
+  "name": "Manos y Ley — Marco Legal y Comunidad Sorda del Perú",
+  "description": "Guía editorial interactiva sobre el marco legal de las personas con discapacidad en el Perú (Ley 29973 y Ley 29535), videoteca en Lengua de Señas Peruana (LSP) y cultura de la comunidad sorda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
